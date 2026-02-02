@@ -1,0 +1,9 @@
+
+{
+  "name": "Salman Education Site",
+  "description": "A premier YouTube-inspired educational platform for SSC and HSC students in Bangladesh, featuring AI-powered lecture summaries and semantic search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
